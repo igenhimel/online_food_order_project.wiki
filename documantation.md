@@ -1,6 +1,6 @@
-Chapter 1
+# Chapter 1
 
-Introduction
+# Introduction
 
 We know about Facebook right? Which is created by Mark Zuckerberg. Generally we write lots of posts on FB. We will make a web based application which is similar. The name of our application is Dairy Of Dream. Where user can  write different types of post and view the post  
 
