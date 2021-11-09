@@ -5,10 +5,10 @@
 We know about Facebook right? Which is created by Mark Zuckerberg. Generally we write lots of posts on FB. We will make a web based application which is similar. The name of our application is Dairy Of Dream. Where user can  write different types of post and view the post  
 
 
-1.1 Purpose
+## 1.1 Purpose
 Our project aims to provide a way for individuals  to write  posts regarding their daily life or other and also to communicate with their readers quickly and easily. According to matters of interest the user can get a good experience with our web based application because they can also follow something. There will be different features for registered users where they can explore recent posts. Registered users can also give comments into the posts, and bookmark the post according to their interest.
 
-1.2 Intended Audience
+## 1.2 Intended Audience
 
 Developer 
 Project Tester
