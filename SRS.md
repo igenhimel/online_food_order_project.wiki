@@ -1,10 +1,9 @@
 
 
-                   `_Software Requirements Specification_`
-                                 `_for_`
-                      `_E-Blogging Web Application_`
-                     
-                              `_Prepared by:_`
+        <html></body><h3>Software Requirements Specification</h3>
+                       <h3>for</h3>
+              E-Blogging Web Application</body></html>
+
 
 Name
 Id
