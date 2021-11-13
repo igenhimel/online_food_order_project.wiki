@@ -1,9 +1,9 @@
 
-<h3>Software Requirements Specification</h3>
-<h3>E-Blogging Web Application</h3>
+<p><b>Software Requirements Specification</b><</p>
+<p><b>E-Blogging Web Application</b></p>
 
 
-<h4>Prepared By</h4>
+<p></b>Prepared By</b></p>
 
 
 <table>
@@ -13,13 +13,25 @@
 <td>Md. Habib Al Hasan</td>
 <td>1812664642</td>
 </tr>
+<tr>
+<td>Sheikh Asiful Islam</td>
+<td>1812664642</td>
+</tr>
+<tr>
+<td>Israk Entisar</td>
+<td>1812664642</td>
+</tr>
+<tr>
+<td>Alvi Anowar</td>
+<td>1812664642</td>
+</tr>
 </table>
 
 
 
-<h3>North South University</h3>
-<h3>Software Engineering (CSE - 327)</h3>                                 
-<h3>4th November 2021 </h3>
+<p><b>North South University</b></p>
+<p><b>Software Engineering (CSE - 327)</b></p>
+<p><b>4th November 2021 </p></p>
 
 # Content
 
@@ -152,11 +164,11 @@ Requirements
 
 3.1 Functional Requirements 
 
-1. <h4>As a new user</h4> 
-   <h4>I want to register</h4>
-   <h4>So that I will be the registered user and  the system can remember me and my data</h4>
+1. <p><b>As a new user</b></p> 
+   <p><b>I want</b> to register</p>
+   <p><b>So that</b> I will be the registered user and  the system can remember me and my data</p>
 
-   <p>Confirmation: </p>   
+   <p><b>Confirmation: </b></p> 
 
    a.Success: registered account and refer to the login page.
 
@@ -172,11 +184,11 @@ Requirements
    *  “Password can contain @, -, * and must be 8 to 20 characters long.”
 
 
-2. <h4>As a registered user</h4>    
-   <h4>I want to log in</h4>
-   <h4>so that the system can authenticate me.</h4>
+2. <p><b>As a registered user</b></p>    
+   <p><b>I want</b> to log in</p>
+   <p><b>so that</b> the system can authenticate me.</p>
        
-   <p>Confirmation:</p>
+   <p><b>Confirmation:</b></p>
 
    a. Federated Login service provide: Google OAuth2.0 API
    <p></p>
@@ -192,11 +204,11 @@ Requirements
    * “Service is inaccessible. Please try again later”
 
 
-3. <h4>As a Registered user</h4>
-   <h4>I want to create my profile</h4>
-   <h4>so that, other users see my profile and check my posts and follow me.</h4>
+3. <p><b>As a Registered user</b></p>
+   <p><b>I want</b> to create my profile</p>
+   <p><b>so that</b>, other users see my profile and check my posts and follow me.</p>
 
-   <p>Confirmation:</p>
+   <p><b>Confirmation:</b></p>
 
    * User has to provide his/her name
    * Users can set profile pictures.
@@ -205,141 +217,155 @@ Requirements
    * User can update his/her details from the profile section.
 
 
-4.  As a registered user
-     I want to see others post
-     So that, I can learn from other and I can use my leisure time by reading the post
+4. <p><b>As a registered user</b></p>
+   <p><b>I want</b> to see others post</p>
+   <p><b>So that</b>, I can learn from other and I can use my leisure time by reading the post</p>
 
-    Confirmation:
+   <p><b>Confirmation:</b></p>
     
-User can read a  post  by single  post view 
-User can read most recent post
-User can read one month/week ago post
-Users can use a filtering method to read any post. 
+   * User can read a  post  by single  post view 
+   * User can read most recent post
+   * User can read one month/week ago post
+   * Users can use a filtering method to read any post. 
 
 
-5.  As a blogger
-     I want to create my own post
-     So that others users see my post from their timeline.
+5. <p><b>As a blogger</b></p>
+   <p><b>I want</b> to create my own post</p>
+   <p><b>So that</b> others users see my post from their timeline.</p>
    
-    Confirmation:
+   <p><b>Confirmation:</b></p>
 
-User can use a rich-text-editor for creating a post
-Verify that the user must provide a post title.
-Verify that the user must provide a post body.
-Users provide a tag name for the post.
-Users provide a post thumbnail.
+   * User can use a rich-text-editor for creating a post
+   * Verify that the user must provide a post title.
+   * Verify that the user must provide a post body.
+   * Users provide a tag name for the post.
+   * Users provide a post thumbnail.
 
 
-Success - After a valid post is created refer user to profile page.
+   1. Success - After a valid post is created refer user to profile page.
 
- Display message - “Your post have been successfully posted”
+       * Display message - “Your post have been successfully posted”
 
-Failure - After failure post will be drafted.
+   2. Failure - After failure post will be drafted.
 
       Display message - 
 
-“Please provide a post title”
-“Please Provide a post body”
-“Post title length should less than 100 characters”
-“Post body length should be less than 5000 characters”
-“Thumbnail picture should be JPG/JPEG/PNG format”      
+   * “Please provide a post title”
+   * “Please Provide a post body”
+   * “Post title length should less than 100 characters”
+   * “Post body length should be less than 5000 characters”
+   * “Thumbnail picture should be JPG/JPEG/PNG format”      
 
 
 
- 6. As a blogger
-     I want to like and dislike feature
-     So that, I can share my support for a specific post
+ 6. <p><b>As a blogger</b></p>
+    <p><b>I want</b> to like and dislike feature</p>
+    <p><b>So that</b>, I can share my support for a specific post</p>
 
-      Confirmation:
-Success : user can like and dislike only if they are logged in
+    <p><b>Confirmation:</b></p>
+   
+    1. Success : user can like and dislike only if they are logged in
 
-User can see a like and dislike button
-User can check how many like 
+    * User can see a like and dislike button
+    * User can check how many like 
 
+    2. Failures:
 
-Failures;
- user can’t  like and dislike if they are not registered
+    * user can’t  like and dislike if they are not registered
 
-7. As a blogger
-  I want to comment 
-  So that, I can share my opinion for a specific post
+7. <p><b>As a blogger</b></p>
+   <p><b>I want</b> to comment</p> 
+   <p><b>So that</b>, I can share my opinion for a specific post</p>
 
-Confirmation:
-Success: 
-Blogger must create a profile for doing a comment 
-Blogger can also reply to others' comments.
-Failure:
- User can’t do a comment without a profile
+   <p><b>Confirmation:</b></p>
 
-8. As a blogger 
- I want to Bookmarks post
- So that I can find the post easily and read it in my preferable time 
+   1. Success: 
+   
+   * Blogger must create a profile for doing a comment 
+   * Blogger can also reply to others' comments.
 
-Confirmation:
-Success: 
-Success will be happened when user will be logged in  
-blogger see a bookmarks button on readers post
-blogger can read the bookmark post later from their profile
-
-Failure:
- User can’t do this action if they have no profile
-
-
-9. As a blogger
-    I want to see others profile
-    So that I can follow them if I like their activity
-
-Confirmation:
-Blogger can follow other blogger
-
-10. As a user 
-      I want to search post 
-      So that I can easily find my favourite post
+   2. Failure:
  
-Confirmation:
+   * Blogger can’t do a comment without a profile
 
-Users should proper idea regarding the specific post tag that they want to search
-Users can type freely because the system is not case sensitive. 
+8. <p><b>As a blogger</b></p> 
+   <p><b>I want</b> to Bookmarks post</p>
+   <p><b>So that</b> I can find the post easily and read it in my preferable time.</p> 
 
+   <p><b>Confirmation:</b></p>
 
+   1. Success: 
 
-11. As a blogger
-      I want to see notification
-      So that I can get idea who are the supporter or commenter of my post 
+   * Success will be happened when user will be logged in  
+   * blogger see a bookmarks button on readers post
+   * blogger can read the bookmark post later from their profile
 
-      Confirmation:
-Blogger can get recent comment notification
-Blogger can see who like their post
-Blogger can see who are the commenter
-
-12. As a blogger
-      I want to modify my profile
-      So that I can update my profile according to my wish
-
-Confirmation:
-Blogger can change their password 
-Blogger can update their post
-Blogger can delete their post
-Blogger can update their profile biodata
+   2. Failure:
+ 
+   * User can’t do this action if they have no profile
 
 
+9. <p><b>As a blogger</b></p>
+   <p><b>I want</b> to see others profile</p>
+   <p><b>So that</b> I can follow them if I like their activity.</p>
+
+   <p><b>Confirmation:</b></p>
+
+   * Blogger can follow other blogger
+
+10. <p><b>As a user</b></p> 
+    <p><b>I want</b> to search post</p>
+    <p><b>So that</b> I can easily find my favourite post.</b>
+ 
+    <p><b>Confirmation:</b></p>
+
+    * Users should proper idea regarding the specific post tag that they want to search
+    * Users can type freely because the system is not case sensitive. 
 
 
-3.2 Non Functional Requirements
 
-Performance Requirements:
+11. <p><b>As a blogger</b></p>
+    <p><b>I want</b> to see notification</p>
+    <p><b>So that</b> I can get idea who are the supporter or commenter of my post.</p>
 
-The system must not accumulate high numbers of users without any fault.
- Response to any kind of interaction must not take too long to appear on the screen.
+    <p><b>Confirmation:</b></p>
+    
+    * Blogger can get recent comment notification.
+    * Blogger can see who like their post.
+    * Blogger can see who are the commenter.
 
-Security Requirements:
- System will use a secure database.
- Normal users can just read or write information but they cannot edit or modify existing information.
+12. <p><b>As a blogger</b></p>
+    <p><b>I want</b> to modify my profile</p>
+    <p><b>So that</b> I can update my profile according to my wish.</p>
 
-Error Handling:
-OS must handle expected or unexpected errors in ways that prevent loss in information and long down time period.
+    <p><b>Confirmation:</b></p>
 
-Safety Requirements: 
-System use must not cause any harm to human users
+    * Blogger can change their password 
+    * Blogger can update their post
+    * Blogger can delete their post
+    * Blogger can update their profile biodata
+
+
+
+
+### 3.2 Non Functional Requirements
+
+<h4>Performance Requirements:</h4>
+
+*  The system must not accumulate high numbers of users without any fault.
+*  Response to any kind of interaction must not take too long to appear on the screen.
+
+<h4>Security Requirements:</h4>
+
+*  System will use a secure database.
+*  Normal users can just read or write information but they cannot edit or modify existing information.
+
+<h4>Error Handling:</h4>
+
+* OS must handle expected or unexpected errors in ways that prevent loss in information and long down time period.
+
+<h4>Safety Requirements: </h4>
+
+* System use must not cause any harm to human users
 
 
