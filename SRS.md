@@ -1,9 +1,9 @@
 
-<p><b>Software Requirements Specification</b><</p>
-<p><b>E-Blogging Web Application</b></p>
+**Software Requirements Specification**<br>
+**E-Blogging Web Application**<br>
 
 
-<p></b>Prepared By</b></p>
+**Prepared By**<br>
 
 
 <table>
@@ -15,15 +15,15 @@
 </tr>
 <tr>
 <td>Sheikh Asiful Islam</td>
-<td>1812664642</td>
+<td>1812250042</td>
 </tr>
 <tr>
 <td>Israk Entisar</td>
-<td>1812664642</td>
+<td>1811480642</td>
 </tr>
 <tr>
 <td>Alvi Anowar</td>
-<td>1812664642</td>
+<td>1813403642</td>
 </tr>
 </table>
 
@@ -164,11 +164,11 @@ Requirements
 
 3.1 Functional Requirements 
 
-1. <p><b>As a new user</b></p> 
-   <p><b>I want</b> to register</p>
-   <p><b>So that</b> I will be the registered user and  the system can remember me and my data</p>
+1.  **As a new user**<br>
+    **I want** to register<br>
+    **So that** I will be the registered user and  the system can remember me and my data<br>
 
-   <p><b>Confirmation: </b></p> 
+   **Confirmation:**<br>
 
    a.Success: registered account and refer to the login page.
 
@@ -184,31 +184,31 @@ Requirements
    *  “Password can contain @, -, * and must be 8 to 20 characters long.”
 
 
-2. <p><b>As a registered user</b></p>    
-   <p><b>I want</b> to log in</p>
-   <p><b>so that</b> the system can authenticate me.</p>
+2. **As a registered user**<br>
+   **I want** to log in<br>
+   **so that** the system can authenticate me.<br>
        
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**
 
-   a. Federated Login service provide: Google OAuth2.0 API
-   <p></p>
-   b. Success – valid user logged in and refer to user profile page
+   a. Federated Login service provide: Google OAuth2.0 API<br>
+
+   b. Success – valid user logged in and refer to user profile page<br>
 
    * Always store logged-in user information in cookies and sessions for persistent data availability and continuous login until cookie/session 
      expiration or logout.
 
-   c. Failure: Display Message -
+   c. Failure: Display Message -<br>
 
    * “Authentication Failed!.” - display an error message
    * In case the user forgot their password, they can reset their password through their email.
    * “Service is inaccessible. Please try again later”
 
 
-3. <p><b>As a Registered user</b></p>
-   <p><b>I want</b> to create my profile</p>
-   <p><b>so that</b>, other users see my profile and check my posts and follow me.</p>
+3. **As a Registered user**<br>
+   **I want** to create my profile<br>
+   **So that**, other users see my profile and check my posts and follow me.<br>
 
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**<br>
 
    * User has to provide his/her name
    * Users can set profile pictures.
@@ -217,11 +217,11 @@ Requirements
    * User can update his/her details from the profile section.
 
 
-4. <p><b>As a registered user</b></p>
-   <p><b>I want</b> to see others post</p>
-   <p><b>So that</b>, I can learn from other and I can use my leisure time by reading the post</p>
+4. **As a registered user**<br>
+   **I want** to see others post<br>
+   **So that**, I can learn from other and I can use my leisure time by reading the post<br>
 
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**
     
    * User can read a  post  by single  post view 
    * User can read most recent post
@@ -229,11 +229,11 @@ Requirements
    * Users can use a filtering method to read any post. 
 
 
-5. <p><b>As a blogger</b></p>
-   <p><b>I want</b> to create my own post</p>
-   <p><b>So that</b> others users see my post from their timeline.</p>
+5. **As a blogger**<br>
+   **I want** to create my own post<br>
+   **So that** others users see my post from their timeline.<br>
    
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**<br>
 
    * User can use a rich-text-editor for creating a post
    * Verify that the user must provide a post title.
@@ -258,11 +258,11 @@ Requirements
 
 
 
- 6. <p><b>As a blogger</b></p>
-    <p><b>I want</b> to like and dislike feature</p>
-    <p><b>So that</b>, I can share my support for a specific post</p>
+ 6. **As a blogger**<br>
+    **I want** to like and dislike feature<br>
+    **So that**, I can share my support for a specific post<br>
 
-    <p><b>Confirmation:</b></p>
+    **Confirmation:**<br>
    
     1. Success : user can like and dislike only if they are logged in
 
@@ -273,11 +273,11 @@ Requirements
 
     * user can’t  like and dislike if they are not registered
 
-7. <p><b>As a blogger</b></p>
-   <p><b>I want</b> to comment</p> 
-   <p><b>So that</b>, I can share my opinion for a specific post</p>
+7. **As a blogger**<br>
+   **I want** to comment<br>
+   **So that**, I can share my opinion for a specific post.<br>
 
-   <p><b>Confirmation:</b></p>
+   Confirmation:
 
    1. Success: 
    
@@ -288,11 +288,11 @@ Requirements
  
    * Blogger can’t do a comment without a profile
 
-8. <p><b>As a blogger</b></p> 
-   <p><b>I want</b> to Bookmarks post</p>
-   <p><b>So that</b> I can find the post easily and read it in my preferable time.</p> 
+8. **As a blogger**<br>
+   **I want** to Bookmarks post<br>
+   **So that** I can find the post easily and read it in my preferable time.<br>
 
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**<br>
 
    1. Success: 
 
@@ -305,40 +305,40 @@ Requirements
    * User can’t do this action if they have no profile
 
 
-9. <p><b>As a blogger</b></p>
-   <p><b>I want</b> to see others profile</p>
-   <p><b>So that</b> I can follow them if I like their activity.</p>
+9. **As a blogger**<br>
+   **I want** to see others profile<br>
+   **So that** I can follow them if I like their activity.<br>
 
-   <p><b>Confirmation:</b></p>
+   **Confirmation:**<br>
 
    * Blogger can follow other blogger
 
-10. <p><b>As a user</b></p> 
-    <p><b>I want</b> to search post</p>
-    <p><b>So that</b> I can easily find my favourite post.</b>
+10. **As a user**<br>
+    **I want** to search post<br>
+    **So that** I can easily find my favourite post.<br>
  
-    <p><b>Confirmation:</b></p>
+    **Confirmation:**<br>
 
     * Users should proper idea regarding the specific post tag that they want to search
     * Users can type freely because the system is not case sensitive. 
 
 
 
-11. <p><b>As a blogger</b></p>
-    <p><b>I want</b> to see notification</p>
-    <p><b>So that</b> I can get idea who are the supporter or commenter of my post.</p>
+11. **As a blogger**<br>
+    **I want** to see notification<br>
+    **So that** I can get idea who are the supporter or commenter of my post.<br>
 
-    <p><b>Confirmation:</b></p>
+    **Confirmation:**<br>
     
     * Blogger can get recent comment notification.
     * Blogger can see who like their post.
     * Blogger can see who are the commenter.
 
-12. <p><b>As a blogger</b></p>
-    <p><b>I want</b> to modify my profile</p>
-    <p><b>So that</b> I can update my profile according to my wish.</p>
+12. **As a blogger**<br>
+    **I want** to modify my profile<br>
+    **So that** I can update my profile according to my wish.<br>
 
-    <p><b>Confirmation:</b></p>
+    **Confirmation:**<br>
 
     * Blogger can change their password 
     * Blogger can update their post
